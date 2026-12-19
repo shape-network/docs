@@ -115,6 +115,11 @@ export const MainnetBridgesCards: FC = () => {
         href="https://superbridge.app/shape-mainnet"
       />
       <Card title="Alchemy" href="https://shape-mainnet.bridge.alchemy.com/" />
+      <Card
+        title="Bitpont"
+        subtitle="Find routes to Shape by token or contract address"
+        href="https://www.bitpont.com/bridge/networks/evm-360/receive/"
+      />
     </Cards>
   );
 };
